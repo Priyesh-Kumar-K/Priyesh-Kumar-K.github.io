@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://se6.dcld8hobt5ui239rv1406dn6ft5y9dece.oast.site/sitemap.xml
